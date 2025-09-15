@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="th">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Login</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header>
+        <h1>🔑 Login</h1>
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="register.html">Register</a>
+            <a href="login.html">Login</a>
+            <a href="profile.html">Profile</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <form id="form-login" class="form">
+                <label>Username
+                    <input type="text" name="username" required />
+                </label>
+                <label>Password
+                    <input type="password" name="password" required />
+                </label>
+                <button type="submit">Login</button>
+                <p id="login-msg" class="msg"></p>
+            </form>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
